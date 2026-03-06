@@ -1,0 +1,18 @@
+body{
+    background-color: rgb(19, 104, 75);
+    color: aliceblue;
+    font-family: 'Courier New', Courier, monospace;
+}
+button {
+    width: 110px;
+    padding: auto;
+
+}
+.naveg{
+    display:flex;
+    justify-content: center;
+    padding-left: 50px;
+
+
+
+}
